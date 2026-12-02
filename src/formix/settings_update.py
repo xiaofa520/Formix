@@ -144,8 +144,8 @@ class UpdateRow(QWidget):
         self.remove_button.setObjectName("secondary")
         self.remove_button.setProperty("glyph", "trash.svg")
         self.remove_button.setMinimumHeight(40)
-        self.remove_button.setVisible(component != "app")
         layout.addWidget(self.remove_button)
+        self.remove_button.setVisible(component != "app")
         connect_action(self.remove_button, self.remove_engine)
         self.removing = False
         self.process=QProcess(self)
